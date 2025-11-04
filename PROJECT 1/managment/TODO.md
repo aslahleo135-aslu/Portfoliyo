@@ -1,0 +1,2 @@
+- [x] Fix UnboundLocalError in deleteStd by renaming local variable
+- [x] Fix UnboundLocalError in edit by renaming local variable
